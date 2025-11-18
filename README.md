@@ -19,6 +19,13 @@ The goal is to understand data cleaning techniques, handle messy real-world data
 The original dataset is very large and not included in this repo.  
 Instead, a **200-row clean sample** (`fifa21_sample_200.csv`) is provided for reproducibility.
 
+---
+
+## Dataset Details
+Shape - (18979 rows, 77 columns) --> This is a high-dimensional, large dataset, perfect for advanced EDA + feature engineering practice.
+First 20 Columns - ['photoUrl', 'LongName', 'playerUrl', 'Nationality', 'Positions', 'Name', 'Age', '↓OVA', 'POT', 'Team & Contract', 'ID', 'Height', 'Weight', 'foot', 'BOV', ...]
+
+
 This sample contains:
 - Player attributes  
 - Physical and technical ratings  
